@@ -2,7 +2,7 @@
 // ใส่โทเคน
 const STUDENT_CONFIG = {
   studentId: "68023357",
-  studentName: "พัชรพงษ์ นามภิชัย",
+  studentName: "พัชรพงษ์ นามภิชัย ",
   backendApiUrl: "https://devops-teacher-api.onrender.com"
 };
 
